@@ -46,6 +46,17 @@
         <input id="q" type="search" placeholder="famous, mona, ancient…" autofocus enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="search">
         <button type="button" id="clear" hidden>Clear</button>
       </form>
+      <div class="photo-row" role="radiogroup" aria-label="Photos">
+        <span class="photo-label">Photos</span>
+        <label class="photo-choice">
+          <input type="radio" name="photos" value="nookipedia" checked>
+          <span>Nookipedia</span>
+        </label>
+        <label class="photo-choice">
+          <input type="radio" name="photos" value="ign">
+          <span>IGN</span>
+        </label>
+      </div>
       <div class="meta-row">
         <p class="progress" id="progress">0 / 43 donated</p>
         <label class="show-donated">
@@ -63,7 +74,8 @@
     </main>
 
     <footer class="credits">
-      <p>Forgery tells from <a href="https://nookipedia.com/wiki/Forgery/New_Horizons" target="_blank" rel="noopener">Nookipedia</a>. Art names, real-world works, and images from the <a href="https://github.com/Norviah/animal-crossing/tree/master/json" target="_blank" rel="noopener">ACNH community spreadsheet</a>.</p>
+      <p>Forgery tells and bundled photos from <a href="https://nookipedia.com/wiki/Forgery/New_Horizons" target="_blank" rel="noopener">Nookipedia</a>. Art names and real-world works from the <a href="https://github.com/Norviah/animal-crossing/tree/master/json" target="_blank" rel="noopener">ACNH community spreadsheet</a>.</p>
+      <p id="ign-credit" hidden>Comparison photos from <a href="https://www.ign.com/wikis/animal-crossing-new-horizons/ACNH_Art_Guide:_Real_and_Fake_Paintings_and_Sculptures" target="_blank" rel="noopener">IGN's art guide</a>. If one does not load, the Nookipedia image is shown instead.</p>
       <p>Look adapted from <a href="https://turnipprophet.io" target="_blank" rel="noopener">Turnip Prophet</a> by Mike Bryant, <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache License 2.0</a>.</p>
       <p>Unofficial fan tool. Not affiliated with Nintendo.</p>
       <details class="backup">

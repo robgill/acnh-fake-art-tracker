@@ -259,6 +259,53 @@ a {
   cursor: pointer;
 }
 
+.photo-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.photo-label {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--title-color);
+}
+
+.photo-choice {
+  position: relative;
+  cursor: pointer;
+}
+
+.photo-choice input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.photo-choice span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--center-bg-color);
+  box-shadow: 0 1px 3px var(--shadow-6);
+  font-weight: 800;
+}
+
+.photo-choice input:checked + span {
+  background: var(--real-bg);
+  color: #fff;
+}
+
+.photo-choice input:focus-visible + span {
+  outline: 3px solid var(--real-bg);
+  outline-offset: 2px;
+}
+
 .meta-row {
   display: flex;
   align-items: center;
