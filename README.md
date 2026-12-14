@@ -16,8 +16,9 @@ The icon is labelled Fake Art. Donations are stored on that phone. Use **Backup 
 
 ## Credits
 
-- Forgery tells: [Nookipedia — artwork forgeries in New Horizons](https://nookipedia.com/wiki/Forgery/New_Horizons). Nookipedia text is available under Creative Commons Attribution-ShareAlike.
-- Art names, real-world works, and image URLs: the community [Data Spreadsheet for Animal Crossing: New Horizons](https://github.com/Norviah/animal-crossing/tree/master/json), published as JSON by Norviah.
+- Forgery tells and the bundled photos: [Nookipedia — artwork forgeries in New Horizons](https://nookipedia.com/wiki/Forgery/New_Horizons). Nookipedia text is available under Creative Commons Attribution-ShareAlike.
+- Art names and real-world works: the community [Data Spreadsheet for Animal Crossing: New Horizons](https://github.com/Norviah/animal-crossing/tree/master/json), published as JSON by Norviah.
+- Optional comparison photos, loaded from IGN and not stored in this repo: [IGN's real and fake art guide](https://www.ign.com/wikis/animal-crossing-new-horizons/ACNH_Art_Guide:_Real_and_Fake_Paintings_and_Sculptures).
 - Visual style adapted from [Turnip Prophet](https://turnipprophet.io) by Mike Bryant ([source](https://github.com/mikebryant/ac-nh-turnip-prices)), Apache License 2.0. See [NOTICE](NOTICE).
 
 This project is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).

@@ -7,8 +7,10 @@
     "artist": "Leonardo da Vinci, circa 1487, Pen and ink on paper",
     "hasForgery": true,
     "tell": "Fake has a coffee stain in the top right corner.",
-    "realImage": "img/academic-painting-real.jpg",
-    "fakeImage": "img/academic-painting-fake.jpg"
+    "realImage": "img/academic-painting-real.webp",
+    "fakeImage": "img/academic-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/e/ef/ACNH_AcademicPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/d/d5/ACNH_AcademicPainting_Fake1.jpg"
   },
   {
     "id": "amazing-painting",
@@ -18,8 +20,10 @@
     "artist": "Rembrandt van Rijn, 1642, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake's man in the middle, dressed in black, is not wearing a hat.",
-    "realImage": "img/amazing-painting-real.jpg",
-    "fakeImage": "img/amazing-painting-fake.jpg"
+    "realImage": "img/amazing-painting-real.webp",
+    "fakeImage": "img/amazing-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/b/b5/ACNH_AmazingPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/d/d7/ACNH_AmazingPainting_Fake1.jpg"
   },
   {
     "id": "ancient-statue",
@@ -29,8 +33,10 @@
     "artist": "Artist Unknown, 1000-400 BCE, Fired pottery",
     "hasForgery": true,
     "tell": "Fake has a pair of antennae on its head.",
-    "realImage": "img/ancient-statue-real.png",
-    "fakeImage": "img/ancient-statue-fake.png"
+    "realImage": "img/ancient-statue-real.webp",
+    "fakeImage": "img/ancient-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c8/ACNH_AncientStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/a/a8/ACNH_AncientStatue_Fake1.jpg"
   },
   {
     "id": "basic-painting",
@@ -40,8 +46,10 @@
     "artist": "Thomas Gainsborough, 1770, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake boy has a bowl haircut with long bangs.",
-    "realImage": "img/basic-painting-real.jpg",
-    "fakeImage": "img/basic-painting-fake.jpg"
+    "realImage": "img/basic-painting-real.webp",
+    "fakeImage": "img/basic-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/6/6e/ACNH_BasicPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/0/0a/ACNH_BasicPainting_False1.jpg"
   },
   {
     "id": "beautiful-statue",
@@ -51,8 +59,10 @@
     "artist": "Artist Unknown, circa 130 BCE, Marble",
     "hasForgery": true,
     "tell": "Fake wears three necklaces.",
-    "realImage": "img/beautiful-statue-real.png",
-    "fakeImage": "img/beautiful-statue-fake.png"
+    "realImage": "img/beautiful-statue-real.webp",
+    "fakeImage": "img/beautiful-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c2/ACNH_BeautifulStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/f/fe/ACNH_BeautifulStatue_False1.jpg"
   },
   {
     "id": "calm-painting",
@@ -62,8 +72,10 @@
     "artist": "Georges Seurat, circa 1885, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/calm-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/calm-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/6/6e/Calm_Painting.png",
+    "ignFake": null
   },
   {
     "id": "common-painting",
@@ -73,8 +85,10 @@
     "artist": "Jean-François Millet, 1857, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/common-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/common-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/0/07/ACNH_CommonPaintingTrue1.jpg",
+    "ignFake": null
   },
   {
     "id": "detailed-painting",
@@ -84,8 +98,10 @@
     "artist": "Itō Jakuchū, 18th century, Dyed silk",
     "hasForgery": true,
     "tell": "Fake has purple flowers and no stamp or signature on the left.",
-    "realImage": "img/detailed-painting-real.jpg",
-    "fakeImage": "img/detailed-painting-fake.jpg"
+    "realImage": "img/detailed-painting-real.webp",
+    "fakeImage": "img/detailed-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/0/01/ACNH_DetailedPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/10/ACNH_DetailedPainting_Fake1.jpg"
   },
   {
     "id": "dynamic-painting",
@@ -95,8 +111,10 @@
     "artist": "Katsushika Hokusai, circa 1831, Woodblock print",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/dynamic-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/dynamic-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/f/f1/ACNH_DynamicPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "familiar-statue",
@@ -106,8 +124,10 @@
     "artist": "Auguste Rodin, 1902, Bronze",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/familiar-statue-real.png",
-    "fakeImage": null
+    "realImage": "img/familiar-statue-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/6/64/ACNH_FamiliarStatue_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "famous-painting",
@@ -117,8 +137,10 @@
     "artist": "Leonardo da Vinci, circa 1503, Oil on poplar",
     "hasForgery": true,
     "tell": "Fake has raised eyebrows.",
-    "realImage": "img/famous-painting-real.jpg",
-    "fakeImage": "img/famous-painting-fake.jpg"
+    "realImage": "img/famous-painting-real.webp",
+    "fakeImage": "img/famous-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/f/fc/ACNH_FamousPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/9f/ACNH_FamousPainting_Fake1.jpg"
   },
   {
     "id": "flowery-painting",
@@ -128,8 +150,10 @@
     "artist": "Vincent van Gogh, circa 1888, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/flowery-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/flowery-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/a/a1/ACNH_GoldenPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "gallant-statue",
@@ -139,8 +163,10 @@
     "artist": "Michelangelo, circa 1504, Marble",
     "hasForgery": true,
     "tell": "Fake David holds a book between his arm and waist.",
-    "realImage": "img/gallant-statue-real.png",
-    "fakeImage": "img/gallant-statue-fake.png"
+    "realImage": "img/gallant-statue-real.webp",
+    "fakeImage": "img/gallant-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/d/dd/ACNH_GallantStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/18/ACNH_GallantStatue_Fake1.jpg"
   },
   {
     "id": "glowing-painting",
@@ -150,8 +176,10 @@
     "artist": "Joseph Mallord William Turner, 1839, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/glowing-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/glowing-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/2/22/ACNH_GlowingPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "graceful-painting",
@@ -161,8 +189,10 @@
     "artist": "Hishikawa Moronobu, 17th century, Color on silk",
     "hasForgery": true,
     "tell": "Fake is missing the white collar and fills the whole frame.",
-    "realImage": "img/graceful-painting-real.jpg",
-    "fakeImage": "img/graceful-painting-fake.jpg"
+    "realImage": "img/graceful-painting-real.webp",
+    "fakeImage": "img/graceful-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/7/79/ACNH_GracefulPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/2/2f/ACNH_GracefulPainting_Fake1.jpg"
   },
   {
     "id": "great-statue",
@@ -172,8 +202,10 @@
     "artist": "Thomas Ridgeway Gould, circa 1883, Bronze",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/great-statue-real.png",
-    "fakeImage": null
+    "realImage": "img/great-statue-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/e/ec/ACNH_GreatStatue_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "informative-statue",
@@ -183,8 +215,10 @@
     "artist": "Artist Unknown, 196 BCE, Granodiorite",
     "hasForgery": true,
     "tell": "Fake Rosetta Stone is blue instead of dull gray.",
-    "realImage": "img/informative-statue-real.png",
-    "fakeImage": "img/informative-statue-fake.png"
+    "realImage": "img/informative-statue-real.webp",
+    "fakeImage": "img/informative-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/9c/Informative_Statue_Real.png",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/a/a1/ACNH_InformativeStatue_Fake1.jpg"
   },
   {
     "id": "jolly-painting",
@@ -194,8 +228,10 @@
     "artist": "Giuseppe Arcimboldo, circa 1563, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake is missing the artichoke in its torso.",
-    "realImage": "img/jolly-painting-real.jpg",
-    "fakeImage": "img/jolly-painting-fake.jpg"
+    "realImage": "img/jolly-painting-real.webp",
+    "fakeImage": "img/jolly-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/b/b4/Jolly_painting_animal_crossing_real.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/30/ACNH_JollyPainting_Fake1.jpg"
   },
   {
     "id": "moody-painting",
@@ -205,8 +241,10 @@
     "artist": "Jean-François Millet, circa 1850, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/moody-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/moody-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/b/b2/ACNH_MoodyPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "motherly-statue",
@@ -216,8 +254,10 @@
     "artist": "Artist Unknown, 5th century BCE, Bronze",
     "hasForgery": true,
     "tell": "Fake she-wolf has her tongue hanging out.",
-    "realImage": "img/motherly-statue-real.png",
-    "fakeImage": "img/motherly-statue-fake.png"
+    "realImage": "img/motherly-statue-real.webp",
+    "fakeImage": "img/motherly-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/f/f1/ACNH_MotherlyStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/b/bf/Mother_Statue_Fake.png"
   },
   {
     "id": "moving-painting",
@@ -227,8 +267,10 @@
     "artist": "Sandro Botticelli, circa 1485, Tempera on canvas",
     "hasForgery": true,
     "tell": "Fake shows open sky and floating flowers behind the woman on the right.",
-    "realImage": "img/moving-painting-real.jpg",
-    "fakeImage": "img/moving-painting-fake.jpg"
+    "realImage": "img/moving-painting-real.webp",
+    "fakeImage": "img/moving-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/2/24/ACNH_MovingPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/3f/ACNH_MovingPainting_Fake1.jpg"
   },
   {
     "id": "mysterious-painting",
@@ -238,8 +280,10 @@
     "artist": "Arnold Böcklin, 1883, Oil on wood",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/mysterious-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/mysterious-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/0/0b/ACNH_MysteriousPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "mystic-statue",
@@ -249,8 +293,10 @@
     "artist": "Thutmose, circa 1345 BCE, Limestone",
     "hasForgery": true,
     "tell": "Fake Nefertiti has an earring on her right ear.",
-    "realImage": "img/mystic-statue-real.png",
-    "fakeImage": "img/mystic-statue-fake.png"
+    "realImage": "img/mystic-statue-real.webp",
+    "fakeImage": "img/mystic-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/a/aa/ACNH_MysticStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/33/ACNH_MysticStatue_Fake2.jpg"
   },
   {
     "id": "nice-painting",
@@ -260,8 +306,10 @@
     "artist": "Édouard Manet, 1866, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/nice-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/nice-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/1e/Nice-painting-acnh.jpg",
+    "ignFake": null
   },
   {
     "id": "perfect-painting",
@@ -271,8 +319,10 @@
     "artist": "Paul Cézanne, circa 1899, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/perfect-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/perfect-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c5/ACNH_PerfectPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "proper-painting",
@@ -282,8 +332,10 @@
     "artist": "Édouard Manet, circa 1882, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/proper-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/proper-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/98/Proper_Painting.png",
+    "ignFake": null
   },
   {
     "id": "quaint-painting",
@@ -293,8 +345,10 @@
     "artist": "Johannes Vermeer, circa 1658, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake has a wide, vivid stream pouring from the jug.",
-    "realImage": "img/quaint-painting-real.jpg",
-    "fakeImage": "img/quaint-painting-fake.jpg"
+    "realImage": "img/quaint-painting-real.webp",
+    "fakeImage": "img/quaint-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/37/ACNH_QuaintPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/4/4c/ACNH_QuaintPainting_Fake1.jpg"
   },
   {
     "id": "robust-statue",
@@ -304,8 +358,10 @@
     "artist": "Artist Unknown, 2nd century CE, Marble",
     "hasForgery": true,
     "tell": "Fake has a wristwatch on his right wrist.",
-    "realImage": "img/robust-statue-real.png",
-    "fakeImage": "img/robust-statue-fake.png"
+    "realImage": "img/robust-statue-real.webp",
+    "fakeImage": "img/robust-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/5/58/ACNH_RobustStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/d/d3/ACNH_RobustStatue_Fake1.jpg"
   },
   {
     "id": "rock-head-statue",
@@ -315,8 +371,10 @@
     "artist": "Artist Unknown, circa 1000 BCE, Basalt, andesite",
     "hasForgery": true,
     "tell": "Fake lips curl into a slight smile.",
-    "realImage": "img/rock-head-statue-real.png",
-    "fakeImage": "img/rock-head-statue-fake.png"
+    "realImage": "img/rock-head-statue-real.webp",
+    "fakeImage": "img/rock-head-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/a/af/ACNH_RockHeadStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c3/ACNH_RockHeadStatue_Fake1.jpg"
   },
   {
     "id": "scary-painting",
@@ -326,8 +384,10 @@
     "artist": "Tōshūsai Sharaku, 1794, Woodblock print",
     "hasForgery": true,
     "tell": "Fake eyebrows slant up and in, so he looks sad.",
-    "realImage": "img/scary-painting-real.jpg",
-    "fakeImage": "img/scary-painting-fake.jpg"
+    "realImage": "img/scary-painting-real.webp",
+    "fakeImage": "img/scary-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/b/bc/ACNH_ScaryPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/5/5c/Scary_painting_newhorizons_ign.jpg"
   },
   {
     "id": "scenic-painting",
@@ -337,8 +397,10 @@
     "artist": "Pieter Brueghel the Elder, 1565, Oil on wood panel",
     "hasForgery": true,
     "tell": "Fake has only one hunter in the bottom left.",
-    "realImage": "img/scenic-painting-real.jpg",
-    "fakeImage": "img/scenic-painting-fake.jpg"
+    "realImage": "img/scenic-painting-real.webp",
+    "fakeImage": "img/scenic-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c0/ACNH_ScenicPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/99/ACNH_ScenicPainting_Fake1.jpg"
   },
   {
     "id": "serene-painting",
@@ -348,8 +410,10 @@
     "artist": "Leonardo da Vinci, circa 1490, Oil on wood panel",
     "hasForgery": true,
     "tell": "Fake ermine is black and white, not pure white.",
-    "realImage": "img/serene-painting-real.jpg",
-    "fakeImage": "img/serene-painting-fake.jpg"
+    "realImage": "img/serene-painting-real.webp",
+    "fakeImage": "img/serene-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/95/ACNH_SerencePainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/9a/ACNH_SerenePainting_Fake1.jpg"
   },
   {
     "id": "sinking-painting",
@@ -359,8 +423,10 @@
     "artist": "John Everett Millais, 1852, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/sinking-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/sinking-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/6/62/ACNH_SinkingPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "solemn-painting",
@@ -370,8 +436,10 @@
     "artist": "Diego Velázquez, circa 1656, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake shows the background man's right arm raised in a wave.",
-    "realImage": "img/solemn-painting-real.jpg",
-    "fakeImage": "img/solemn-painting-fake.jpg"
+    "realImage": "img/solemn-painting-real.webp",
+    "fakeImage": "img/solemn-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/2/21/ACNH_SolemnPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/90/ACNH_SolemnPainting_Fake1.jpg"
   },
   {
     "id": "tremendous-statue",
@@ -381,8 +449,10 @@
     "artist": "Artist Unknown, 1200 BCE, Bronze",
     "hasForgery": true,
     "tell": "Fake has a lid on top.",
-    "realImage": "img/tremendous-statue-real.png",
-    "fakeImage": "img/tremendous-statue-fake.png"
+    "realImage": "img/tremendous-statue-real.webp",
+    "fakeImage": "img/tremendous-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/4/4e/Trememndous_statue.png",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/5/51/ACNH_TremendousStatue_False1.jpg"
   },
   {
     "id": "twinkling-painting",
@@ -392,8 +462,10 @@
     "artist": "Vincent van Gogh, 1889, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/twinkling-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/twinkling-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/c/c9/ACNH_TwinklingPainting_True1.jpg",
+    "ignFake": null
   },
   {
     "id": "valiant-statue",
@@ -403,8 +475,10 @@
     "artist": "Artist Unknown, circa 190 BCE, Marble",
     "hasForgery": true,
     "tell": "Fake is mirrored, with its left leg in front.",
-    "realImage": "img/valiant-statue-real.png",
-    "fakeImage": "img/valiant-statue-fake.png"
+    "realImage": "img/valiant-statue-real.webp",
+    "fakeImage": "img/valiant-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/7/7f/ACNH_ValiantStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/35/ACNH_ValiantStatue_Fake1.jpg"
   },
   {
     "id": "warm-painting",
@@ -414,8 +488,10 @@
     "artist": "Francisco de Goya, circa 1805, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/warm-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/warm-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/9/94/Warm_painting.png",
+    "ignFake": null
   },
   {
     "id": "warrior-statue",
@@ -425,8 +501,10 @@
     "artist": "Artist Unknown, 210 BCE, Earthenware",
     "hasForgery": true,
     "tell": "Fake soldier is holding a shovel.",
-    "realImage": "img/warrior-statue-real.png",
-    "fakeImage": "img/warrior-statue-fake.png"
+    "realImage": "img/warrior-statue-real.webp",
+    "fakeImage": "img/warrior-statue-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/14/ACNH_WarriorStatue_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/0/00/ACNH_WarriorStatue_False1.jpg"
   },
   {
     "id": "wild-painting-left-half",
@@ -436,8 +514,10 @@
     "artist": "Tawaraya Sōtatsu, 17th century, Gold leaf and ink on paper",
     "hasForgery": true,
     "tell": "Fake Raijin is green instead of white.",
-    "realImage": "img/wild-painting-left-half-real.jpg",
-    "fakeImage": "img/wild-painting-left-half-fake.jpg"
+    "realImage": "img/wild-painting-left-half-real.webp",
+    "fakeImage": "img/wild-painting-left-half-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/3/37/ACNH_WildPaintingLeft_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/14/ACNH_WildPaintingLeft_Fake1.jpg"
   },
   {
     "id": "wild-painting-right-half",
@@ -447,8 +527,10 @@
     "artist": "Tawaraya Sōtatsu, 17th century, Gold leaf and ink on paper",
     "hasForgery": true,
     "tell": "Fake Fūjin is white instead of green.",
-    "realImage": "img/wild-painting-right-half-real.jpg",
-    "fakeImage": "img/wild-painting-right-half-fake.jpg"
+    "realImage": "img/wild-painting-right-half-real.webp",
+    "fakeImage": "img/wild-painting-right-half-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/8/8c/ACNH_WildPaintingRight_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/e/ef/Wildright_ign.jpg"
   },
   {
     "id": "wistful-painting",
@@ -458,8 +540,10 @@
     "artist": "Johannes Vermeer, circa 1665, Oil on canvas",
     "hasForgery": true,
     "tell": "Fake earring is star-shaped.",
-    "realImage": "img/wistful-painting-real.jpg",
-    "fakeImage": "img/wistful-painting-fake.jpg"
+    "realImage": "img/wistful-painting-real.webp",
+    "fakeImage": "img/wistful-painting-fake.webp",
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/1/1f/ACNH_WistfulPainting_True1.jpg",
+    "ignFake": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/f/f0/ACNH_WistfulPainting_Fake1.jpg"
   },
   {
     "id": "worthy-painting",
@@ -469,7 +553,9 @@
     "artist": "Eugène Delacroix, 1830, Oil on canvas",
     "hasForgery": false,
     "tell": null,
-    "realImage": "img/worthy-painting-real.jpg",
-    "fakeImage": null
+    "realImage": "img/worthy-painting-real.webp",
+    "fakeImage": null,
+    "ignReal": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/animal-crossing-new-horizons/5/5d/ACNH_WorthyPainting_True1.jpg",
+    "ignFake": null
   }
 ]

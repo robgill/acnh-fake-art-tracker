@@ -43,6 +43,7 @@ from the community Data Spreadsheet for Animal Crossing: New Horizons, as
 published in JSON by Norviah:
 https://github.com/Norviah/animal-crossing/tree/master/json
 
-In-game images were downloaded from those URLs (painting textures and statue
-icons) so the tracker works offline. They are the same genuine and fake assets
-shown on Nookipedia.
+Bundled photos are the highest-resolution New Horizons files from Nookipedia
+(in-game photos and full textures), saved in this repo so the tracker works
+offline. Optional IGN comparison photos are not stored here; the app loads
+them from IGN when that photo source is selected.

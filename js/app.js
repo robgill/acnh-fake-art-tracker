@@ -1,6 +1,7 @@
 "use strict";
 
 const STORAGE_KEY = "redd-art-donated";
+const PHOTO_KEY = "redd-art-photos";
 
 function artworkMatches(art, query) {
   const fold = (value) =>
@@ -73,21 +74,39 @@ function shortArtist(artist) {
   return comma === -1 ? text : text.slice(0, comma);
 }
 
-function figureHtml(src, label, name, eager) {
+function photoSource() {
+  const picked = document.querySelector('input[name="photos"]:checked');
+  return picked && picked.value === "ign" ? "ign" : "nookipedia";
+}
+
+function imageChoice(item, kind) {
+  const local = kind === "fake" ? item.fakeImage : item.realImage;
+  const remote = kind === "fake" ? item.ignFake : item.ignReal;
+  if (photoSource() === "ign" && remote) return { src: remote, fallback: local || "" };
+  return { src: local, fallback: "" };
+}
+
+function figureHtml(src, fallback, label, name, eager) {
   const alt = label + " " + name;
   const cap = label === "Fake" ? "cap cap-fake" : "cap cap-real";
+  const remote = /^https?:/i.test(src);
   return (
     "<figure><button type=\"button\" class=\"zoom\" data-zoom=\"" +
     esc(src) +
     "\" data-alt=\"" +
     esc(alt) +
+    "\" data-fallback=\"" +
+    esc(fallback) +
     "\" aria-label=\"" +
     esc("Enlarge " + alt) +
     "\"><img src=\"" +
     esc(src) +
     "\" alt=\"\" decoding=\"async\" loading=\"" +
     (eager ? "eager" : "lazy") +
-    "\"></button><figcaption class=\"" +
+    "\"" +
+    (fallback ? " data-fallback=\"" + esc(fallback) + "\"" : "") +
+    (remote ? " referrerpolicy=\"no-referrer\"" : "") +
+    "></button><figcaption class=\"" +
     cap +
     "\">" +
     esc(label) +
@@ -97,9 +116,11 @@ function figureHtml(src, label, name, eager) {
 
 function cardHtml(item, index) {
   const on = donated.has(item.id);
-  const figures = [figureHtml(item.realImage, "Real", item.name, index < 2)];
-  if (item.hasForgery && item.fakeImage) {
-    figures.push(figureHtml(item.fakeImage, "Fake", item.name, index < 2));
+  const real = imageChoice(item, "real");
+  const figures = [figureHtml(real.src, real.fallback, "Real", item.name, index < 2)];
+  if (item.hasForgery && (item.fakeImage || item.ignFake)) {
+    const fake = imageChoice(item, "fake");
+    if (fake.src) figures.push(figureHtml(fake.src, fake.fallback, "Fake", item.name, index < 2));
   }
   const note = item.hasForgery
     ? "<p class=\"tell\">" + esc(item.tell) + "</p>"
@@ -223,14 +244,35 @@ function restoreFromText(text) {
   return "Restored " + kept.length + " donated." + extra;
 }
 
-function openLightbox(src, alt) {
+function openLightbox(src, alt, fallback) {
   lastFocus = document.activeElement;
+  lightboxImg.onerror = function () {
+    if (fallback && lightboxImg.getAttribute("src") !== fallback) lightboxImg.src = fallback;
+  };
+  lightboxImg.referrerPolicy = /^https?:/i.test(src) ? "no-referrer" : "strict-origin-when-cross-origin";
   lightboxImg.src = src;
   lightboxImg.alt = alt;
   lightboxCaption.textContent = alt;
   lightbox.hidden = false;
   document.body.classList.add("no-scroll");
   lightboxClose.focus();
+}
+
+function updatePhotoCredit() {
+  const credit = document.getElementById("ign-credit");
+  if (credit) credit.hidden = photoSource() !== "ign";
+}
+
+function initPhotoSource() {
+  let saved = "nookipedia";
+  try {
+    if (localStorage.getItem(PHOTO_KEY) === "ign") saved = "ign";
+  } catch (err) {
+    saved = "nookipedia";
+  }
+  const input = document.querySelector('input[name="photos"][value="' + saved + '"]');
+  if (input) input.checked = true;
+  updatePhotoCredit();
 }
 
 function closeLightbox() {
@@ -275,8 +317,43 @@ list.addEventListener("change", (event) => {
 list.addEventListener("click", (event) => {
   const button = event.target.closest("[data-zoom]");
   if (!button) return;
-  openLightbox(button.getAttribute("data-zoom"), button.getAttribute("data-alt"));
+  openLightbox(
+    button.getAttribute("data-zoom"),
+    button.getAttribute("data-alt"),
+    button.getAttribute("data-fallback")
+  );
 });
+
+list.addEventListener(
+  "error",
+  (event) => {
+    const img = event.target;
+    if (!img || img.tagName !== "IMG") return;
+    const fallback = img.getAttribute("data-fallback");
+    if (!fallback || img.dataset.fellback === "1") return;
+    img.dataset.fellback = "1";
+    img.removeAttribute("referrerpolicy");
+    img.src = fallback;
+    const button = img.closest("[data-zoom]");
+    if (button) button.setAttribute("data-zoom", fallback);
+  },
+  true
+);
+
+for (const input of document.querySelectorAll('input[name="photos"]')) {
+  input.addEventListener("change", () => {
+    if (!input.checked) return;
+    try {
+      localStorage.setItem(PHOTO_KEY, input.value);
+    } catch (err) {
+      // Keep the choice for this visit even if storage is blocked.
+    }
+    updatePhotoCredit();
+    if (ready) buildList();
+  });
+}
+
+initPhotoSource();
 
 document.getElementById("backup-download").addEventListener("click", () => {
   const text = currentBackup();
