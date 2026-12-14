@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <title>Redd's Fake Art Tracker – Animal Crossing: New Horizons</title>
+  <meta name="description" content="Real vs fake art checker and museum art tracker for Animal Crossing: New Horizons. Type the artwork Redd names, see how to spot a forgery, and mark pieces you've donated.">
+  <link rel="canonical" href="https://robgill.github.io/acnh-fake-art-tracker/">
+  <meta property="og:title" content="Redd's Fake Art Tracker – Animal Crossing: New Horizons">
+  <meta property="og:description" content="Real vs fake art checker and museum art tracker for Animal Crossing: New Horizons. Type the artwork Redd names, see how to spot a forgery, and mark pieces you've donated.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://robgill.github.io/acnh-fake-art-tracker/">
+  <meta property="og:image" content="https://robgill.github.io/acnh-fake-art-tracker/icons/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Redd's Fake Art Tracker, a real vs fake art checker for Animal Crossing: New Horizons">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Redd's Fake Art Tracker – Animal Crossing: New Horizons">
+  <meta name="twitter:description" content="Real vs fake art checker and museum art tracker for Animal Crossing: New Horizons.">
+  <meta name="twitter:image" content="https://robgill.github.io/acnh-fake-art-tracker/icons/og.png">
+  <meta name="theme-color" content="#DEF2D9">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#DEF2D9">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1A1A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Fake Art">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="intro">
+      <p class="eyebrow">Animal Crossing: New Horizons</p>
+      <h1>Redd's Fake Art Tracker</h1>
+      <p class="lede">Type the name Redd just said.</p>
+    </header>
+
+    <div class="toolbar">
+      <form class="search" role="search">
+        <label class="sr-only" for="q">Artwork name</label>
+        <input id="q" type="search" placeholder="famous, mona, ancient…" autofocus enterkeyhint="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="search">
+        <button type="button" id="clear" hidden>Clear</button>
+      </form>
+      <div class="meta-row">
+        <p class="progress" id="progress">0 / 43 donated</p>
+        <label class="show-donated">
+          <input type="checkbox" id="show-donated">
+          <span class="switch" aria-hidden="true"></span>
+          <span>Show donated</span>
+        </label>
+      </div>
+    </div>
+
+    <p id="empty" class="empty" aria-live="polite"></p>
+    <noscript><p class="error">Turn on JavaScript to search the art and save donations.</p></noscript>
+    <main id="list">
+      <p class="loading">Loading art…</p>
+    </main>
+
+    <footer class="credits">
+      <p>Forgery tells from <a href="https://nookipedia.com/wiki/Forgery/New_Horizons" target="_blank" rel="noopener">Nookipedia</a>. Art names, real-world works, and images from the <a href="https://github.com/Norviah/animal-crossing/tree/master/json" target="_blank" rel="noopener">ACNH community spreadsheet</a>.</p>
+      <p>Look adapted from <a href="https://turnipprophet.io" target="_blank" rel="noopener">Turnip Prophet</a> by Mike Bryant, <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache License 2.0</a>.</p>
+      <p>Unofficial fan tool. Not affiliated with Nintendo.</p>
+      <details class="backup">
+        <summary>Backup / Restore</summary>
+        <p class="hint">Donations stay in this browser. Download a JSON file or copy the text, then import it if you switch phones or clear Safari. On iPhone, Copy is the reliable option.</p>
+        <div class="backup-actions">
+          <button type="button" class="btn" id="backup-download">Download</button>
+          <button type="button" class="btn" id="backup-copy">Copy</button>
+          <button type="button" class="btn" id="backup-import">Import text</button>
+          <label class="btn">Import file
+            <input id="import-file" type="file" accept="application/json,.json,text/plain,.txt" hidden>
+          </label>
+        </div>
+        <label class="sr-only" for="backup-text">Backup JSON</label>
+        <textarea id="backup-text" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        <p id="backup-status" class="hint" role="status"></p>
+      </details>
+    </footer>
+  </div>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <button type="button" class="btn" id="lightbox-close">Close</button>
+      <img id="lightbox-img" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
