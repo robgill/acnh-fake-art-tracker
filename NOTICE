@@ -1,0 +1,48 @@
+Redd's Fake Art Tracker
+https://github.com/robgill/acnh-fake-art-tracker
+
+This project is licensed under the Apache License, Version 2.0.
+See the LICENSE file.
+
+--------------------------------------------------------------------------------
+Turnip Prophet
+--------------------------------------------------------------------------------
+
+Originally developed by Mike Bryant, with great thanks to Ninji
+
+Original project location: https://github.com/mikebryant/ac-nh-turnip-prices
+
+The visual style of this app (colour variables, the dotted background, dialog
+colours, and pill controls in css/styles.css) is adapted from Turnip Prophet's
+css/styles.css. That file was modified for this project: layout and component
+rules were rewritten, and a few text colours were darkened for phone screens.
+Turnip Prophet is licensed under the Apache License, Version 2.0.
+
+--------------------------------------------------------------------------------
+Fonts
+--------------------------------------------------------------------------------
+
+Varela Round — SIL Open Font License, Version 1.1.
+Copyright and licence text: fonts/varela-round-OFL.txt
+
+Raleway — SIL Open Font License, Version 1.1.
+Copyright and licence text: fonts/raleway-OFL.txt
+
+Latin and Latin Extended subsets are included so the fonts load offline.
+
+--------------------------------------------------------------------------------
+Data
+--------------------------------------------------------------------------------
+
+Forgery tells are short paraphrases of facts published by Nookipedia:
+https://nookipedia.com/wiki/Forgery/New_Horizons
+Nookipedia text is available under Creative Commons Attribution-ShareAlike.
+
+Artwork names, real-world titles, artists, and the original image URLs come
+from the community Data Spreadsheet for Animal Crossing: New Horizons, as
+published in JSON by Norviah:
+https://github.com/Norviah/animal-crossing/tree/master/json
+
+In-game images were downloaded from those URLs (painting textures and statue
+icons) so the tracker works offline. They are the same genuine and fake assets
+shown on Nookipedia.
